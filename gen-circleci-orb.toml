@@ -9,7 +9,7 @@ source_url = "https://github.com/jerus-org/jci-coverage"
 # Only the builder stage uses it: the runtime stage is the generator's slim
 # default, with no Rust toolchain, since `complexity` and `upload` compile
 # nothing and run no tests.
-builder_image = "rust:1-slim-trixie@sha256:6f14b2b4b278ec0d50aa1d69541c304ce0f95e0f6268487aa9924af1c2e9aebe"
+builder_image = "rust:1-slim-trixie@sha256:391b75c3f92c9be38199a8c5b93a4e05394f1b33e288aac99f327706f918a578"
 # Hand-authored orb files the generator does not produce; without this the
 # prune step would delete them as orphans on the next `generate`.
 custom_files = [
