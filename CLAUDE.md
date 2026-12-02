@@ -62,6 +62,9 @@ gen-circleci-orb.toml       # the generator's config (hand-maintained)
   ignores and license policy. `.cargo/audit.toml` and `crates/*/about.toml`'s
   accepted lists are derived from it by `jci-audit sync`: never edit them by
   hand.
+- `pcu.toml` holds the `verify-signatures` policy. It is read from `main`, never
+  from the branch under review. Only GitHub App bot addresses go in its allow
+  list; people are trusted by being collaborators with write access.
 - `PRLOG.md` and the crate's `CHANGELOG.md` are generated from the Conventional
   Commit titles: do not edit them.
 
@@ -112,4 +115,4 @@ and `toolkit/release_prlog`; the `orb-release` workflow builds the image and
 publishes the orb. The coverage jobs after the prlog update in `update_prlog.yml`
 and `release.yml` carry a small `commands:` block to cover the head of `main`: no
 toolkit job can do that yet (digital-prstv/circleci-toolkit#564). A pull request
-runs `verify_commit_signatures`.
+runs `verify_commit_signatures`, which reads `pcu.toml` from `main`.
