@@ -9,6 +9,7 @@ tracked in each crate's `CHANGELOG.md` (`<crate>-v<VERSION>` tags).
 ### Changed
 
 - docs-say report was removed in 0.0.21(pr [#132])
+- chore-bump toolkit to 8.1.1(pr [#145])
 
 ### Fixed
 
@@ -413,6 +414,7 @@ tracked in each crate's `CHANGELOG.md` (`<crate>-v<VERSION>` tags).
 [#137]: https://github.com/jerus-org/jci-coverage/pull/137
 [#138]: https://github.com/jerus-org/jci-coverage/pull/138
 [#141]: https://github.com/jerus-org/jci-coverage/pull/141
+[#145]: https://github.com/jerus-org/jci-coverage/pull/145
 [Unreleased]: https://github.com/jerus-org/jci-coverage/compare/v0.0.21...HEAD
 [0.0.21]: https://github.com/jerus-org/jci-coverage/compare/v0.0.20...v0.0.21
 [0.0.20]: https://github.com/jerus-org/jci-coverage/compare/v0.0.19...v0.0.20
