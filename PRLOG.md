@@ -9,6 +9,10 @@ tracked in each crate's `CHANGELOG.md` (`<crate>-v<VERSION>` tags).
 ### Changed
 
 - docs-say report was removed in 0.0.21(pr [#132])
+- chore-bump toolkit to 8.1.1(pr [#145])
+- docs-replace CLAUDE.md with the thin version(pr [#146])
+- chore-add verify-signatures policy(pr [#147])
+- chore-turn on the verify-signatures hard stop(pr [#150])
 
 ### Fixed
 
@@ -24,6 +28,9 @@ tracked in each crate's `CHANGELOG.md` (`<crate>-v<VERSION>` tags).
 - deps: lock file maintenance(pr [#137])
 - deps: update rust crate anyhow to 1.0.105(pr [#138])
 - deps: lock file maintenance(pr [#141])
+- deps: lock file maintenance(pr [#144])
+- deps: lock file maintenance(pr [#152])
+- deps: update rust crate clap to 4.6.10(pr [#149])
 
 ## [0.0.21] - 2026-11-06
 
@@ -413,6 +420,13 @@ tracked in each crate's `CHANGELOG.md` (`<crate>-v<VERSION>` tags).
 [#137]: https://github.com/jerus-org/jci-coverage/pull/137
 [#138]: https://github.com/jerus-org/jci-coverage/pull/138
 [#141]: https://github.com/jerus-org/jci-coverage/pull/141
+[#145]: https://github.com/jerus-org/jci-coverage/pull/145
+[#146]: https://github.com/jerus-org/jci-coverage/pull/146
+[#147]: https://github.com/jerus-org/jci-coverage/pull/147
+[#144]: https://github.com/jerus-org/jci-coverage/pull/144
+[#150]: https://github.com/jerus-org/jci-coverage/pull/150
+[#152]: https://github.com/jerus-org/jci-coverage/pull/152
+[#149]: https://github.com/jerus-org/jci-coverage/pull/149
 [Unreleased]: https://github.com/jerus-org/jci-coverage/compare/v0.0.21...HEAD
 [0.0.21]: https://github.com/jerus-org/jci-coverage/compare/v0.0.20...v0.0.21
 [0.0.20]: https://github.com/jerus-org/jci-coverage/compare/v0.0.19...v0.0.20
