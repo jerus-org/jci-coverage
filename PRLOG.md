@@ -13,6 +13,7 @@ tracked in each crate's `CHANGELOG.md` (`<crate>-v<VERSION>` tags).
 - docs-replace CLAUDE.md with the thin version(pr [#146])
 - chore-add verify-signatures policy(pr [#147])
 - chore-turn on the verify-signatures hard stop(pr [#150])
+- docs-link the humantime ignore to its issue(pr [#143])
 
 ### Fixed
 
@@ -431,6 +432,7 @@ tracked in each crate's `CHANGELOG.md` (`<crate>-v<VERSION>` tags).
 [#149]: https://github.com/jerus-org/jci-coverage/pull/149
 [#154]: https://github.com/jerus-org/jci-coverage/pull/154
 [#153]: https://github.com/jerus-org/jci-coverage/pull/153
+[#143]: https://github.com/jerus-org/jci-coverage/pull/143
 [Unreleased]: https://github.com/jerus-org/jci-coverage/compare/v0.0.21...HEAD
 [0.0.21]: https://github.com/jerus-org/jci-coverage/compare/v0.0.20...v0.0.21
 [0.0.20]: https://github.com/jerus-org/jci-coverage/compare/v0.0.19...v0.0.20
