@@ -32,6 +32,7 @@ tracked in each crate's `CHANGELOG.md` (`<crate>-v<VERSION>` tags).
 - deps: lock file maintenance(pr [#152])
 - deps: update rust crate clap to 4.6.10(pr [#149])
 - deps: lock file maintenance(pr [#154])
+- deps: update rust crate serde_json to 1.0.157(pr [#153])
 
 ## [0.0.21] - 2026-11-06
 
@@ -429,6 +430,7 @@ tracked in each crate's `CHANGELOG.md` (`<crate>-v<VERSION>` tags).
 [#152]: https://github.com/jerus-org/jci-coverage/pull/152
 [#149]: https://github.com/jerus-org/jci-coverage/pull/149
 [#154]: https://github.com/jerus-org/jci-coverage/pull/154
+[#153]: https://github.com/jerus-org/jci-coverage/pull/153
 [Unreleased]: https://github.com/jerus-org/jci-coverage/compare/v0.0.21...HEAD
 [0.0.21]: https://github.com/jerus-org/jci-coverage/compare/v0.0.20...v0.0.21
 [0.0.20]: https://github.com/jerus-org/jci-coverage/compare/v0.0.19...v0.0.20
