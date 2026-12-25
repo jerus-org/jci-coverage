@@ -16,7 +16,7 @@ orbs:
   # Dogfood: the coverage jobs below use this crate's own published orb.
   jci-coverage: jerus-org/jci-coverage@0.0.21
   # >>> gen-circleci-orb (managed — edits overwritten by 'gen-circleci-orb update')
-  gen-circleci-orb: jerus-org/gen-circleci-orb@0.2.7
+  gen-circleci-orb: jerus-org/gen-circleci-orb@0.2.8
   # <<< gen-circleci-orb
 commands:
   # Move to the commit the report job covered, and label what is uploaded as
