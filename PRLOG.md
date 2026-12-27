@@ -37,6 +37,7 @@ tracked in each crate's `CHANGELOG.md` (`<crate>-v<VERSION>` tags).
 - deps: lock file maintenance(pr [#155])
 - deps: update rust crate git2 to 0.22.0 [security](pr [#156])
 - deps: update rust:1-slim-trixie docker digest to bdf548b(pr [#157])
+- deps: update dependency gen-circleci-orb to v0.2.8(pr [#158])
 
 ## [0.0.21] - 2026-11-06
 
@@ -439,6 +440,7 @@ tracked in each crate's `CHANGELOG.md` (`<crate>-v<VERSION>` tags).
 [#155]: https://github.com/jerus-org/jci-coverage/pull/155
 [#156]: https://github.com/jerus-org/jci-coverage/pull/156
 [#157]: https://github.com/jerus-org/jci-coverage/pull/157
+[#158]: https://github.com/jerus-org/jci-coverage/pull/158
 [Unreleased]: https://github.com/jerus-org/jci-coverage/compare/v0.0.21...HEAD
 [0.0.21]: https://github.com/jerus-org/jci-coverage/compare/v0.0.20...v0.0.21
 [0.0.20]: https://github.com/jerus-org/jci-coverage/compare/v0.0.19...v0.0.20
