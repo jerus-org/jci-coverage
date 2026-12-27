@@ -41,6 +41,7 @@ tracked in each crate's `CHANGELOG.md` (`<crate>-v<VERSION>` tags).
 - deps: update dependency toolkit to v8.1.3(pr [#159])
 - deps: update rust crate lcov2cobertura to 1.1.0(pr [#160])
 - deps: update tracing packages(pr [#161])
+- deps: update rust crate quick-xml to 0.43.0(pr [#162])
 
 ## [0.0.21] - 2026-11-06
 
@@ -447,6 +448,7 @@ tracked in each crate's `CHANGELOG.md` (`<crate>-v<VERSION>` tags).
 [#159]: https://github.com/jerus-org/jci-coverage/pull/159
 [#160]: https://github.com/jerus-org/jci-coverage/pull/160
 [#161]: https://github.com/jerus-org/jci-coverage/pull/161
+[#162]: https://github.com/jerus-org/jci-coverage/pull/162
 [Unreleased]: https://github.com/jerus-org/jci-coverage/compare/v0.0.21...HEAD
 [0.0.21]: https://github.com/jerus-org/jci-coverage/compare/v0.0.20...v0.0.21
 [0.0.20]: https://github.com/jerus-org/jci-coverage/compare/v0.0.19...v0.0.20
